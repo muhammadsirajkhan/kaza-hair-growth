@@ -41,6 +41,9 @@
       "other": "{{ count }} items"
     }
   },
+  "collections": {
+    "title": "Collections"
+  },
   "customers": {
     "login": {
       "email": "Email",
@@ -49,12 +52,51 @@
       "title": "Login"
     }
   },
-  "collections": {
-    "title": "Collections"
-  },
-  "products": {
-    "add_to_cart": "Add to cart",
-    "sold_out": "Sold out"
+  "gempages": {
+    "Carousel": {
+      "no_slider": "No Slider"
+    },
+    "CarouselV3": {
+      "no_slider": "No Slider"
+    },
+    "Newsletter": {
+      "err_msg_default": "Can’t send email. Please try again later.",
+      "success_msg_default": "Thanks for subscribing"
+    },
+    "IconListV2": {
+      "icons_not_found": "Icons not found"
+    },
+    "IconList": {
+      "icons_not_found": "Icons not found"
+    },
+    "IconListHoz": {
+      "icons_not_found": "Icons not found"
+    },
+    "Product": {
+      "product_not_found": "Product not found"
+    },
+    "ProductList": {
+      "product_not_found": "Product Not Found!",
+      "no_products_found": "No products found!",
+      "no_related_products": "No related products!"
+    },
+    "ProductListV3": {
+      "product_not_found": "Product Not Found!",
+      "no_products_found": "No products found!",
+      "no_related_products": "No related products!"
+    },
+    "ProductTitle": {
+      "product_not_found": "Product Not Found"
+    },
+    "ProductVariants": {
+      "please_select": "Please select an option"
+    },
+    "StockCounter": {
+      "let_buy_now": "<mark>HURRY!</mark> LET BUY NOW"
+    },
+    "Breadcrumb": {
+      "home": "Home"
+    }
   },
   "general": {
     "accessibility": {
@@ -76,10 +118,66 @@
     "expires_on": "Expires on {{ expires_on }}",
     "use_at_checkout": "Use this gift card at checkout"
   },
+  "labels": {
+    "menu": "Menu",
+    "section_id": "Section ID (menu anchor)",
+    "section_id_info": "Used for menu links. Example: faq becomes #faq. Use lowercase letters, numbers, and hyphens only.",
+    "logo": "Logo",
+    "logo_text": "Logo text",
+    "heading": "Heading",
+    "subheading": "Subheading",
+    "text": "Text",
+    "title": "Title",
+    "description": "Description",
+    "image": "Image",
+    "background_image": "Background image",
+    "product_image": "Product image",
+    "center_image": "Center image",
+    "before_image": "Before image",
+    "after_image": "After image",
+    "button_label": "Button label",
+    "button_url": "Button URL",
+    "cta_label": "CTA label",
+    "cta_url": "CTA URL",
+    "icon": "Icon",
+    "badge_1": "Badge 1",
+    "badge_2": "Badge 2",
+    "badge_3": "Badge 3",
+    "badge_text": "Badge text",
+    "rating": "Rating",
+    "rating_text": "Rating text",
+    "quote": "Quote",
+    "author": "Author",
+    "step_number": "Step number",
+    "position": "Position",
+    "background_style": "Background style",
+    "social_instagram": "Instagram URL",
+    "social_facebook": "Facebook URL",
+    "social_twitter": "X (Twitter) URL",
+    "kaza_beige": "Beige",
+    "kaza_gold": "Gold accent",
+    "kaza_accent_black": "Accent black"
+  },
+  "options": {
+    "position": {
+      "top_left": "Top left",
+      "bottom_left": "Bottom left",
+      "top_right": "Top right",
+      "bottom_right": "Bottom right"
+    },
+    "background_style": {
+      "gray": "Light gray",
+      "beige": "Beige"
+    }
+  },
   "password": {
     "title": "This shop is private",
     "password": "Password",
     "enter": "Enter"
+  },
+  "products": {
+    "add_to_cart": "Add to cart",
+    "sold_out": "Sold out"
   },
   "search": {
     "title": "Search",
@@ -324,58 +422,6 @@
         "overlay_on_hero": "Overlay on hero",
         "overlay_on_hero_info": "Header sits over the hero with a transparent background until scroll."
       }
-    }
-  },
-  "labels": {
-    "menu": "Menu",
-    "section_id": "Section ID (menu anchor)",
-    "section_id_info": "Used for menu links. Example: faq becomes #faq. Use lowercase letters, numbers, and hyphens only.",
-    "logo": "Logo",
-    "logo_text": "Logo text",
-    "heading": "Heading",
-    "subheading": "Subheading",
-    "text": "Text",
-    "title": "Title",
-    "description": "Description",
-    "image": "Image",
-    "background_image": "Background image",
-    "product_image": "Product image",
-    "center_image": "Center image",
-    "before_image": "Before image",
-    "after_image": "After image",
-    "button_label": "Button label",
-    "button_url": "Button URL",
-    "cta_label": "CTA label",
-    "cta_url": "CTA URL",
-    "icon": "Icon",
-    "badge_1": "Badge 1",
-    "badge_2": "Badge 2",
-    "badge_3": "Badge 3",
-    "badge_text": "Badge text",
-    "rating": "Rating",
-    "rating_text": "Rating text",
-    "quote": "Quote",
-    "author": "Author",
-    "step_number": "Step number",
-    "position": "Position",
-    "background_style": "Background style",
-    "social_instagram": "Instagram URL",
-    "social_facebook": "Facebook URL",
-    "social_twitter": "X (Twitter) URL",
-    "kaza_beige": "Beige",
-    "kaza_gold": "Gold accent",
-    "kaza_accent_black": "Accent black"
-  },
-  "options": {
-    "position": {
-      "top_left": "Top left",
-      "bottom_left": "Bottom left",
-      "top_right": "Top right",
-      "bottom_right": "Bottom right"
-    },
-    "background_style": {
-      "gray": "Light gray",
-      "beige": "Beige"
     }
   }
 }
