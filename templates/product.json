@@ -16,24 +16,24 @@
           "type": "benefit",
           "settings": {
             "icon": "shopify://shop_images/p3.webp",
-            "title": "Thicker strands over time",
-            "text": "Rootalix actives support the look of fuller, denser hair with consistent daily use."
+            "title": "GO AFTER DHT AT THE ROOT",
+            "text": ""
           }
         },
         "benefit_2": {
           "type": "benefit",
           "settings": {
             "icon": "shopify://shop_images/p1.webp",
-            "title": "Less shedding on brush and in shower",
-            "text": "Peptide and botanical support for stronger-feeling anchoring at the root."
+            "title": "REINFORCE YOUR ROOTS",
+            "text": ""
           }
         },
         "benefit_3": {
           "type": "benefit",
           "settings": {
             "icon": "shopify://shop_images/p2.webp",
-            "title": "Healthier scalp feel and appearance",
-            "text": "Ceramides, allantoin, and sodium PCA hydrate and calm the scalp environment."
+            "title": "TAKE BACK FULLER-LOOKING DENSITY",
+            "text": ""
           }
         }
       },
@@ -44,9 +44,9 @@
       ],
       "settings": {
         "section_id": "product",
-        "subheading": "Powered by Rootalix",
-        "subtitle": "Our breakthrough cosmetic active for visibly fuller-looking hair",
-        "powered_by_text": "EGCG • Zinc Chloride • Oleanolic Acid • Apigenin • Biotinoyl Tripeptide-1 (2.0% total inclusion)",
+        "subheading": "POWERED BY ROOTALIX™ FINASTERIDE-FREE • MINOXIDIL-FREE",
+        "subtitle": "Thinning doesn’t fix itself. Go after it.",
+        "powered_by_text": "ROOTALIX™ COMPLEX\n(Saw Palmetto • Biotinoyl Tripeptide-1 • DHQG • EGCG • Oleanolic Acid • Apigenin) • Caffeine • Rosemary • Zinc PCA • Acetyl Tetrapeptide-3 • Red Clover • Ceramides",
         "cta_label": "Shop the Serum",
         "show_intro_price": true,
         "price_suffix": ""
@@ -64,19 +64,19 @@
         "highlight_2": {
           "type": "highlight",
           "settings": {
-            "text": "Zero Side Effect"
+            "text": "Natural Complex"
           }
         },
         "highlight_3": {
           "type": "highlight",
           "settings": {
-            "text": "No Artificial Colorants"
+            "text": "Clinically-studied Actives"
           }
         },
         "highlight_4": {
           "type": "highlight",
           "settings": {
-            "text": "Traceable Ingredients"
+            "text": "0 Side Effects"
           }
         },
         "highlight_5": {
@@ -95,6 +95,25 @@
       ],
       "settings": {
         "section_id": "trust"
+      }
+    },
+    "kaza_our_story_LdzLkd": {
+      "type": "kaza-our-story",
+      "name": "t:sections.kaza_our_story.name",
+      "settings": {
+        "section_id": "our-story",
+        "show_intro": true,
+        "badge_text": "",
+        "intro_text": "",
+        "image_label": "",
+        "heading_prefix": "Our",
+        "heading_highlight": "story",
+        "text": "<p>Kaza was created with a simple objective: give men a hair growth solution that actually performs. No gimmicks. No empty promises. Just real science, clean formulation, and measurable results.</p><p>We focus on early-stage thinning — the point where action matters most. Our serum is powered by Rootalix™, a proprietary botanical-bioactive complex designed to fuel follicle activity, strengthen roots, and support visible density improvements. Every ingredient serves a purpose. Nothing extra. Nothing watered down.</p>",
+        "button_label": "Read About Us",
+        "button_url": "",
+        "show_rating": true,
+        "rating": 5,
+        "rating_text": "5000+ Verified 5-star Reviews"
       }
     },
     "kaza_why_choose_Pf3KHL": {
@@ -218,7 +237,7 @@
         "heading_prefix": "What's inside",
         "heading_highlight": "Rootalix",
         "subheading": "the science, simplified",
-        "footer_text": "Total Rootalix inclusion: 2.0% in the finished formula. Components are listed individually on the INCI panel for full transparency"
+        "footer_text": "Total Rootalix inclusion: 2.0% in the finished formula. Components are listed individually on the INCI panel for full transparency\n\nIngredients: Water, Melaleuca Alternifolia (Tea Tree) Distillate, Propanediol 1,3, Dimethyl Isosorbide.\n\nRootalix™ Blend: A proprietary hair growth complex featuring Serenoa Serrulata (Saw Palmetto) Fruit Extract, Biotinoyl Tripeptide-1, DHQG & EGCG, Oleanolic Acid & Apigenin.\n\nThymus Vulgaris Extract, Hydrolysed Silk Protein, Acetyl Tetrapeptide-3, Trifolium Pratense (Clover) Flower Extract, Sodium PCA, Phenoxyethanol, Carbomer, Anhydrous Caffeine, Glycine, Malus Domestica Peel Extract, Zinc Pyrrolidone Carboxylate, Rosemary Officinalis Extract, Ceramide NP, Ceramide AP, Ceramide EOP, Phytosphingosine, Cholesterol, Sodium Lauroyl Lactylate, Xanthan Gum, Allantoin, Sodium Hydroxide, Sodium Gluconate."
       }
     },
     "kaza_product_promo": {
@@ -362,7 +381,6 @@
         "before_image": "shopify://shop_images/before.webp",
         "after_image": "shopify://shop_images/after.webp",
         "handle_label": "Drag",
-        "cta_product": "",
         "initial_position": 25
       }
     },
@@ -429,6 +447,7 @@
   "order": [
     "main",
     "kaza_product_trust",
+    "kaza_our_story_LdzLkd",
     "kaza_why_choose_Pf3KHL",
     "kaza_whats_inside",
     "kaza_product_promo",
